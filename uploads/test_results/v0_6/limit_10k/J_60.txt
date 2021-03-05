@@ -1,0 +1,138 @@
+INFO:    Parser was successful.
+INFO:    Game was created:
+          * quota: 100000
+          * weight sum: 199999
+          * player amount: 60
+          * no null player filter
+INFO:    Calculation time estimation: 289144.094011s (only accurate without swap-usage)
+INFO:    Using the Chinese Remainder Theorem (2 coprimes)
+          * coprime[0] = 4294967296
+          * coprime[1] = 4294967295
+INFO:    Approximated RAM usage: 333740192 Bytes
+INFO:    Start computation (Johnston)
+
+INFO:    Total number of vulnerable coalitions: 3070344270732765224
+INFO:    Raw Johnston: 
+         Player 1: 1.32059e+16
+         Player 3: 1.14915e+16
+         Player 5: 1.02246e+16
+         Player 7: 9.25584e+15
+         Player 9: 8.48872e+15
+         Player 11: 7.8611e+15
+         Player 13: 7.33283e+15
+         Player 15: 6.87762e+15
+         Player 17: 6.47791e+15
+         Player 19: 6.12159e+15
+         Player 21: 5.8001e+15
+         Player 23: 5.50717e+15
+         Player 25: 5.23807e+15
+         Player 27: 4.9892e+15
+         Player 29: 4.75768e+15
+         Player 31: 4.54123e+15
+         Player 33: 4.338e+15
+         Player 35: 4.14644e+15
+         Player 37: 3.96528e+15
+         Player 39: 3.79343e+15
+         Player 41: 3.62998e+15
+         Player 43: 3.47414e+15
+         Player 45: 3.32523e+15
+         Player 47: 3.18265e+15
+         Player 49: 3.04588e+15
+         Player 51: 2.91447e+15
+         Player 53: 2.78801e+15
+         Player 55: 2.66614e+15
+         Player 57: 2.54853e+15
+         Player 59: 2.4349e+15
+         Player 60: 2.21516e+15
+         Player 58: 2.1088e+15
+         Player 56: 2.00571e+15
+         Player 54: 1.90568e+15
+         Player 52: 1.80854e+15
+         Player 50: 1.71412e+15
+         Player 48: 1.62228e+15
+         Player 46: 1.53287e+15
+         Player 44: 1.44578e+15
+         Player 42: 1.36088e+15
+         Player 40: 1.27806e+15
+         Player 38: 1.19723e+15
+         Player 36: 1.11829e+15
+         Player 34: 1.04115e+15
+         Player 32: 9.65735e+14
+         Player 30: 8.91968e+14
+         Player 28: 8.19775e+14
+         Player 26: 7.49092e+14
+         Player 24: 6.79855e+14
+         Player 22: 6.12006e+14
+         Player 20: 5.45488e+14
+         Player 18: 4.80251e+14
+         Player 16: 4.16244e+14
+         Player 14: 3.53422e+14
+         Player 12: 2.91739e+14
+         Player 10: 2.31156e+14
+         Player 8: 1.71632e+14
+         Player 6: 1.1313e+14
+         Player 4: 1.13129e+14
+         Player 2: 1.8272e+08
+INFO:    Calculation completed (2572483265µs)
+
+P1: 0.0679968
+P2: 9.4082e-10
+P3: 0.0591695
+P4: 0.0005825
+P5: 0.0526462
+P6: 0.000582502
+P7: 0.0476581
+P8: 0.000883729
+P9: 0.0437082
+P10: 0.00119022
+P11: 0.0404766
+P12: 0.00150216
+P13: 0.0377566
+P14: 0.00181976
+P15: 0.0354127
+P16: 0.00214323
+P17: 0.0333546
+P18: 0.0024728
+P19: 0.03152
+P20: 0.00280871
+P21: 0.0298646
+P22: 0.0031512
+P23: 0.0283563
+P24: 0.00350056
+P25: 0.0269707
+P26: 0.00385706
+P27: 0.0256893
+P28: 0.00422101
+P29: 0.0244972
+P30: 0.00459272
+P31: 0.0233827
+P32: 0.00497255
+P33: 0.0223363
+P34: 0.00536086
+P35: 0.0213499
+P36: 0.00575803
+P37: 0.0204171
+P38: 0.0061645
+P39: 0.0195323
+P40: 0.0065807
+P41: 0.0186907
+P42: 0.00700712
+P43: 0.0178883
+P44: 0.00744428
+P45: 0.0171215
+P46: 0.00789273
+P47: 0.0163874
+P48: 0.00835308
+P49: 0.0156832
+P50: 0.00882598
+P51: 0.0150065
+P52: 0.00931214
+P53: 0.0143554
+P54: 0.00981232
+P55: 0.0137279
+P56: 0.0103274
+P57: 0.0131223
+P58: 0.0108582
+P59: 0.0125372
+P60: 0.0114058
+used memory: 332624 KB

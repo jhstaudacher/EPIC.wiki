@@ -1,0 +1,316 @@
+INFO:    Parser was successful.
+INFO:    Game was created:
+          * quota: 35951
+          * weight sum: 71901
+          * player amount: 150
+          * no null player filter
+INFO:    Calculation time estimation: 391.817809s (only accurate without swap-usage)
+INFO:    Using GMP library
+INFO:    Approximated RAM usage: 0 Bytes
+INFO:    Start computation (Felsenthal Index)
+
+INFO:    Total number of minimal winning coalitions of least size: 1.14677e+07
+INFO:    Number of minimal winning coalitions of least size individual players belong to: 
+         Player 35: 260629
+         Player 12: 260629
+         Player 19: 260629
+         Player 79: 260629
+         Player 23: 260629
+         Player 48: 260629
+         Player 46: 260629
+         Player 42: 260629
+         Player 128: 260629
+         Player 100: 260629
+         Player 146: 260629
+         Player 14: 260629
+         Player 64: 260629
+         Player 17: 260629
+         Player 139: 260629
+         Player 93: 260629
+         Player 101: 260618
+         Player 106: 260618
+         Player 2: 260617
+         Player 32: 260613
+         Player 143: 260596
+         Player 75: 260579
+         Player 52: 260305
+         Player 58: 259978
+         Player 133: 259816
+         Player 22: 259816
+         Player 41: 259144
+         Player 110: 258928
+         Player 76: 255646
+         Player 122: 251529
+         Player 118: 247204
+         Player 45: 247204
+         Player 53: 239471
+         Player 9: 239471
+         Player 4: 237845
+         Player 25: 214332
+         Player 96: 203880
+         Player 63: 200547
+         Player 97: 191874
+         Player 18: 182475
+         Player 11: 166339
+         Player 114: 160061
+         Player 117: 155768
+         Player 107: 105772
+         Player 70: 101527
+         Player 84: 97388
+         Player 145: 95350
+         Player 149: 93269
+         Player 66: 83396
+         Player 28: 68717
+         Player 137: 44303
+         Player 40: 38047
+         Player 89: 32560
+         Player 119: 30539
+         Player 147: 29543
+         Player 148: 23355
+         Player 73: 22559
+         Player 67: 15312
+         Player 144: 11362
+         Player 65: 11362
+         Player 61: 10517
+         Player 49: 10517
+         Player 56: 9711
+         Player 82: 7637
+         Player 21: 7637
+         Player 140: 7329
+         Player 74: 4882
+         Player 105: 3976
+         Player 38: 3821
+         Player 78: 3372
+         Player 132: 2980
+         Player 102: 1566
+         Player 69: 1566
+         Player 130: 683
+         Player 57: 477
+         Player 125: 458
+         Player 26: 458
+         Player 13: 164
+         Player 150: 126
+         Player 20: 31
+         Player 92: 29
+         Player 1: 19
+         Player 55: 15
+         Player 108: 1
+         Player 86: 1
+         Player 39: 1
+         Player 123: 1
+         Player 141: 1
+         Player 59: 1
+         Player 109: 0
+         Player 87: 0
+         Player 77: 0
+         Player 10: 0
+         Player 91: 0
+         Player 5: 0
+         Player 83: 0
+         Player 138: 0
+         Player 99: 0
+         Player 68: 0
+         Player 135: 0
+         Player 44: 0
+         Player 7: 0
+         Player 121: 0
+         Player 85: 0
+         Player 112: 0
+         Player 94: 0
+         Player 43: 0
+         Player 62: 0
+         Player 51: 0
+         Player 111: 0
+         Player 142: 0
+         Player 103: 0
+         Player 71: 0
+         Player 24: 0
+         Player 34: 0
+         Player 27: 0
+         Player 131: 0
+         Player 15: 0
+         Player 134: 0
+         Player 36: 0
+         Player 129: 0
+         Player 31: 0
+         Player 126: 0
+         Player 50: 0
+         Player 16: 0
+         Player 29: 0
+         Player 115: 0
+         Player 124: 0
+         Player 104: 0
+         Player 88: 0
+         Player 80: 0
+         Player 37: 0
+         Player 95: 0
+         Player 3: 0
+         Player 8: 0
+         Player 136: 0
+         Player 116: 0
+         Player 127: 0
+         Player 90: 0
+         Player 72: 0
+         Player 120: 0
+         Player 30: 0
+         Player 60: 0
+         Player 98: 0
+         Player 33: 0
+         Player 6: 0
+         Player 113: 0
+         Player 47: 0
+         Player 81: 0
+         Player 54: 0
+INFO:    Calculation completed (26413748µs)
+
+P1: 1.65683e-06
+P2: 0.0227262
+P3: 0
+P4: 0.0207405
+P5: 0
+P6: 0
+P7: 0
+P8: 0
+P9: 0.0208823
+P10: 0
+P11: 0.014505
+P12: 0.0227273
+P13: 1.43011e-05
+P14: 0.0227273
+P15: 0
+P16: 0
+P17: 0.0227273
+P18: 0.0159121
+P19: 0.0227273
+P20: 2.70325e-06
+P21: 0.000665959
+P22: 0.0226564
+P23: 0.0227273
+P24: 0
+P25: 0.0186901
+P26: 3.99383e-05
+P27: 0
+P28: 0.00599223
+P29: 0
+P30: 0
+P31: 0
+P32: 0.0227259
+P33: 0
+P34: 0
+P35: 0.0227273
+P36: 0
+P37: 0
+P38: 0.000333197
+P39: 8.72016e-08
+P40: 0.00331776
+P41: 0.0225978
+P42: 0.0227273
+P43: 0
+P44: 0
+P45: 0.0215566
+P46: 0.0227273
+P47: 0
+P48: 0.0227273
+P49: 0.0009171
+P50: 0
+P51: 0
+P52: 0.022699
+P53: 0.0208823
+P54: 0
+P55: 1.30802e-06
+P56: 0.000846815
+P57: 4.15952e-05
+P58: 0.0226705
+P59: 8.72016e-08
+P60: 0
+P61: 0.0009171
+P62: 0
+P63: 0.017488
+P64: 0.0227273
+P65: 0.000990785
+P66: 0.00727227
+P67: 0.00133523
+P68: 0
+P69: 0.000136558
+P70: 0.00885332
+P71: 0
+P72: 0
+P73: 0.00196718
+P74: 0.000425718
+P75: 0.0227229
+P76: 0.0222927
+P77: 0
+P78: 0.000294044
+P79: 0.0227273
+P80: 0
+P81: 0
+P82: 0.000665959
+P83: 0
+P84: 0.00849239
+P85: 0
+P86: 8.72016e-08
+P87: 0
+P88: 0
+P89: 0.00283928
+P90: 0
+P91: 0
+P92: 2.52885e-06
+P93: 0.0227273
+P94: 0
+P95: 0
+P96: 0.0177787
+P97: 0.0167317
+P98: 0
+P99: 0
+P100: 0.0227273
+P101: 0.0227263
+P102: 0.000136558
+P103: 0
+P104: 0
+P105: 0.000346714
+P106: 0.0227263
+P107: 0.00922349
+P108: 8.72016e-08
+P109: 0
+P110: 0.0225789
+P111: 0
+P112: 0
+P113: 0
+P114: 0.0139576
+P115: 0
+P116: 0
+P117: 0.0135832
+P118: 0.0215566
+P119: 0.00266305
+P120: 0
+P121: 0
+P122: 0.0219337
+P123: 8.72016e-08
+P124: 0
+P125: 3.99383e-05
+P126: 0
+P127: 0
+P128: 0.0227273
+P129: 0
+P130: 5.95587e-05
+P131: 0
+P132: 0.000259861
+P133: 0.0226564
+P134: 0
+P135: 0
+P136: 0
+P137: 0.00386329
+P138: 0
+P139: 0.0227273
+P140: 0.000639101
+P141: 8.72016e-08
+P142: 0
+P143: 0.0227244
+P144: 0.000990785
+P145: 0.00831468
+P146: 0.0227273
+P147: 0.0025762
+P148: 0.00203659
+P149: 0.00813321
+P150: 1.09874e-05
+used memory: 181392 KB
