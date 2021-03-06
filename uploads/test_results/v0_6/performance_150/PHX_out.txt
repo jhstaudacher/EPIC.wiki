@@ -12,7 +12,7 @@ INFO:    Using the Chinese Remainder Theorem (3 coprimes)
 INFO:    Approximated RAM usage: 348155264 Bytes
 INFO:    Start computation (PublicHelpXi)
 
-INFO:    Calculation completed (29297395µs)
+INFO:    Calculation completed (29720851µs)
 
 P1: 0.00663838
 P2: 0.00699357

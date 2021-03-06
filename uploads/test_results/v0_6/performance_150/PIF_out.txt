@@ -13,7 +13,7 @@ INFO:    Approximated RAM usage: 348155264 Bytes
 INFO:    Start computation (PowerIndexF)
 
 INFO:    Total number of winning coalitions: 713623846352979940529142984724747568191373312
-INFO:    Calculation completed (38660406µs)
+INFO:    Calculation completed (29934479µs)
 
 P1: 0.00663989
 P2: 0.00697609
