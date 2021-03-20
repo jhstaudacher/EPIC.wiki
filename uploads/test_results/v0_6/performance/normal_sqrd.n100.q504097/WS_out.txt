@@ -1,0 +1,19 @@
+INFO:    Parser was successful.
+INFO:    Game was created:
+          * quota: 504097
+          * weight sum: 1008192
+          * player amount: 100
+          * no null player filter
+INFO:    Calculation time estimation: trivial or not implemented (only accurate without swap-usage)
+INFO:    Using the Chinese Remainder Theorem (4 coprimes)
+          * coprime[0] = 4294967296
+          * coprime[1] = 4294967295
+          * coprime[2] = 4294967293
+          * coprime[3] = 4294967291
+INFO:    Approximated RAM usage: 1451806280 Bytes
+INFO:    Start computation (Number of minimal winning coalitions of smallest cardinality)
+
+INFO:    Calculation completed (213639389µs)
+
+1.2174e+08
+used memory: 1424468 KB

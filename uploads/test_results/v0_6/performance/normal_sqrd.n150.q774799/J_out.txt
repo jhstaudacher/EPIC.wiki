@@ -1,0 +1,11 @@
+INFO:    Parser was successful.
+INFO:    Game was created:
+          * quota: 774799
+          * weight sum: 1549597
+          * player amount: 150
+          * no null player filter
+INFO:    Calculation time estimation: 2073866.367927s (only accurate without swap-usage)
+INFO:    Using GMP library
+INFO:    Approximated RAM usage: 929925888 Bytes
+INFO:    Start computation (Johnston)
+

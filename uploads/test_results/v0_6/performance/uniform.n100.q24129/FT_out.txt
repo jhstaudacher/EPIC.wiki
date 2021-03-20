@@ -1,0 +1,220 @@
+INFO:    Parser was successful.
+INFO:    Game was created:
+          * quota: 24129
+          * weight sum: 48256
+          * player amount: 100
+          * no null player filter
+INFO:    Calculation time estimation: 134.391703s (only accurate without swap-usage)
+INFO:    Using the Chinese Remainder Theorem (4 coprimes)
+          * coprime[0] = 4294967296
+          * coprime[1] = 4294967295
+          * coprime[2] = 4294967293
+          * coprime[3] = 4294967291
+INFO:    Approximated RAM usage: 55985640 Bytes
+INFO:    Start computation (Felsenthal Index)
+
+INFO:    Total number of minimal winning coalitions of least size: 82068
+INFO:    Number of minimal winning coalitions of least size individual players belong to: 
+         Player 56: 2931
+         Player 18: 2931
+         Player 48: 2931
+         Player 54: 2931
+         Player 75: 2931
+         Player 17: 2931
+         Player 60: 2931
+         Player 4: 2931
+         Player 86: 2931
+         Player 46: 2931
+         Player 21: 2931
+         Player 33: 2928
+         Player 7: 2928
+         Player 10: 2926
+         Player 25: 2912
+         Player 90: 2910
+         Player 99: 2910
+         Player 8: 2818
+         Player 50: 2809
+         Player 58: 2567
+         Player 13: 2524
+         Player 29: 2495
+         Player 19: 2427
+         Player 27: 2379
+         Player 52: 1896
+         Player 87: 1817
+         Player 15: 1757
+         Player 72: 1587
+         Player 63: 1417
+         Player 11: 1274
+         Player 100: 1219
+         Player 37: 662
+         Player 47: 652
+         Player 16: 563
+         Player 55: 453
+         Player 2: 453
+         Player 67: 306
+         Player 31: 113
+         Player 80: 66
+         Player 96: 31
+         Player 14: 26
+         Player 83: 2
+         Player 12: 0
+         Player 92: 0
+         Player 94: 0
+         Player 35: 0
+         Player 62: 0
+         Player 38: 0
+         Player 28: 0
+         Player 43: 0
+         Player 49: 0
+         Player 36: 0
+         Player 70: 0
+         Player 32: 0
+         Player 82: 0
+         Player 39: 0
+         Player 22: 0
+         Player 85: 0
+         Player 40: 0
+         Player 84: 0
+         Player 81: 0
+         Player 64: 0
+         Player 61: 0
+         Player 57: 0
+         Player 88: 0
+         Player 77: 0
+         Player 71: 0
+         Player 73: 0
+         Player 53: 0
+         Player 91: 0
+         Player 69: 0
+         Player 6: 0
+         Player 59: 0
+         Player 98: 0
+         Player 24: 0
+         Player 93: 0
+         Player 42: 0
+         Player 3: 0
+         Player 23: 0
+         Player 65: 0
+         Player 26: 0
+         Player 79: 0
+         Player 78: 0
+         Player 97: 0
+         Player 5: 0
+         Player 74: 0
+         Player 9: 0
+         Player 76: 0
+         Player 34: 0
+         Player 1: 0
+         Player 66: 0
+         Player 51: 0
+         Player 30: 0
+         Player 41: 0
+         Player 68: 0
+         Player 95: 0
+         Player 44: 0
+         Player 20: 0
+         Player 89: 0
+         Player 45: 0
+INFO:    Calculation completed (8150885µs)
+
+P1: 0
+P2: 0.00551981
+P3: 0
+P4: 0.0357143
+P5: 0
+P6: 0
+P7: 0.0356777
+P8: 0.0343374
+P9: 0
+P10: 0.0356534
+P11: 0.0155237
+P12: 0
+P13: 0.030755
+P14: 0.00031681
+P15: 0.0214091
+P16: 0.00686016
+P17: 0.0357143
+P18: 0.0357143
+P19: 0.029573
+P20: 0
+P21: 0.0357143
+P22: 0
+P23: 0
+P24: 0
+P25: 0.0354828
+P26: 0
+P27: 0.0289882
+P28: 0
+P29: 0.0304016
+P30: 0
+P31: 0.00137691
+P32: 0
+P33: 0.0356777
+P34: 0
+P35: 0
+P36: 0
+P37: 0.00806648
+P38: 0
+P39: 0
+P40: 0
+P41: 0
+P42: 0
+P43: 0
+P44: 0
+P45: 0
+P46: 0.0357143
+P47: 0.00794463
+P48: 0.0357143
+P49: 0
+P50: 0.0342277
+P51: 0
+P52: 0.0231028
+P53: 0
+P54: 0.0357143
+P55: 0.00551981
+P56: 0.0357143
+P57: 0
+P58: 0.0312789
+P59: 0
+P60: 0.0357143
+P61: 0
+P62: 0
+P63: 0.0172662
+P64: 0
+P65: 0
+P66: 0
+P67: 0.00372862
+P68: 0
+P69: 0
+P70: 0
+P71: 0
+P72: 0.0193376
+P73: 0
+P74: 0
+P75: 0.0357143
+P76: 0
+P77: 0
+P78: 0
+P79: 0
+P80: 0.000804211
+P81: 0
+P82: 0
+P83: 2.437e-05
+P84: 0
+P85: 0
+P86: 0.0357143
+P87: 0.0221402
+P88: 0
+P89: 0
+P90: 0.0354584
+P91: 0
+P92: 0
+P93: 0
+P94: 0
+P95: 0
+P96: 0.000377736
+P97: 0
+P98: 0
+P99: 0.0354584
+P100: 0.0148535
+used memory: 61356 KB

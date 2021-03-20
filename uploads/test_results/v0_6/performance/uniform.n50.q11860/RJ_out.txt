@@ -1,0 +1,67 @@
+INFO:    Parser was successful.
+INFO:    Game was created:
+          * quota: 11860
+          * weight sum: 23719
+          * player amount: 50
+          * no null player filter
+INFO:    Calculation time estimation: trivial or not implemented (only accurate without swap-usage)
+INFO:    Using the Chinese Remainder Theorem (2 coprimes)
+          * coprime[0] = 4294967296
+          * coprime[1] = 4294967295
+INFO:    Approximated RAM usage: 32991632 Bytes
+INFO:    Start computation (RawJohnston)
+
+INFO:    Total number of vulnerable coalitions: 2709285242189584
+INFO:    Calculation completed (52560896µs)
+
+P1: 1.6337e+12
+P2: 3.18079e+12
+P3: 2.7242e+12
+P4: 8.00858e+12
+P5: 4.0576e+12
+P6: 1.12532e+11
+P7: 5.65938e+12
+P8: 1.42268e+12
+P9: 1.41039e+12
+P10: 7.47061e+11
+P11: 5.31934e+12
+P12: 7.61081e+12
+P13: 1.88714e+12
+P14: 1.09702e+13
+P15: 1.0159e+12
+P16: 1.40345e+11
+P17: 9.87269e+12
+P18: 5.92013e+12
+P19: 3.61866e+12
+P20: 6.42818e+11
+P21: 2.47897e+12
+P22: 6.81696e+12
+P23: 4.06851e+12
+P24: 9.2861e+11
+P25: 7.8487e+12
+P26: 5.07462e+11
+P27: 1.5363e+12
+P28: 3.06852e+11
+P29: 2.63366e+11
+P30: 6.5465e+12
+P31: 5.34636e+10
+P32: 4.39857e+12
+P33: 1.85873e+12
+P34: 3.8077e+12
+P35: 1.88714e+12
+P36: 2.46327e+12
+P37: 3.61147e+11
+P38: 8.74598e+12
+P39: 2.69046e+12
+P40: 5.90023e+11
+P41: 5.99753e+12
+P42: 6.80645e+11
+P43: 6.58246e+12
+P44: 8.00858e+12
+P45: 1.70722e+12
+P46: 4.21749e+12
+P47: 9.53947e+12
+P48: 2.15654e+13
+P49: 2.93451e+12
+P50: 9.74374e+12
+used memory: 39012 KB

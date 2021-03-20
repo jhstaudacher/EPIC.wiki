@@ -1,0 +1,15 @@
+INFO:    Parser was successful.
+INFO:    Game was created:
+          * quota: 774799
+          * weight sum: 1549597
+          * player amount: 150
+          * no null player filter
+INFO:    Calculation time estimation: trivial or not implemented (only accurate without swap-usage)
+INFO:    Using GMP library
+INFO:    Approximated RAM usage: 0 Bytes
+INFO:    Start computation (Number of minimal winning coalitions of smallest cardinality)
+
+INFO:    Calculation completed (729818618µs)
+
+4.10414e+07
+used memory: 4612672 KB

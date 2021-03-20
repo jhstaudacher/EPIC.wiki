@@ -1,0 +1,65 @@
+INFO:    Parser was successful.
+INFO:    Game was created:
+          * quota: 249646
+          * weight sum: 499291
+          * player amount: 50
+          * no null player filter
+INFO:    Calculation time estimation: 145.359962s (only accurate without swap-usage)
+INFO:    Using unsigned integer
+INFO:    Approximated RAM usage: 199717600 Bytes
+INFO:    Start computation (DeeganPackel)
+
+INFO:    Total number of minimal winning coalitions: 46793441725030
+INFO:    Calculation completed (5632033µs)
+
+P1: 0.0200296
+P2: 0.019086
+P3: 0.0203346
+P4: 0.0199999
+P5: 0.0199712
+P6: 0.02005
+P7: 0.0198572
+P8: 0.0202433
+P9: 0.0199081
+P10: 0.0199526
+P11: 0.0202559
+P12: 0.0201592
+P13: 0.0202065
+P14: 0.0199806
+P15: 0.020114
+P16: 0.0201707
+P17: 0.0198387
+P18: 0.0200603
+P19: 0.020376
+P20: 0.0199526
+P21: 0.0198074
+P22: 0.020114
+P23: 0.0199806
+P24: 0.0200097
+P25: 0.0201944
+P26: 0.019086
+P27: 0.0198656
+P28: 0.0195014
+P29: 0.0198572
+P30: 0.0200097
+P31: 0.0199168
+P32: 0.0201251
+P33: 0.0201825
+P34: 0.0201477
+P35: 0.0202309
+P36: 0.0195973
+P37: 0.0202815
+P38: 0.0200196
+P39: 0.0199081
+P40: 0.0199619
+P41: 0.0201363
+P42: 0.0202559
+P43: 0.01977
+P44: 0.0205579
+P45: 0.0202946
+P46: 0.019414
+P47: 0.0199902
+P48: 0.0199806
+P49: 0.0204485
+P50: 0.0198074
+used memory: 203772 KB

@@ -1,0 +1,118 @@
+INFO:    Parser was successful.
+INFO:    Game was created:
+          * quota: 249646
+          * weight sum: 499291
+          * player amount: 50
+          * no null player filter
+INFO:    Calculation time estimation: 127.794937s (only accurate without swap-usage)
+INFO:    Using the Chinese Remainder Theorem (2 coprimes)
+          * coprime[0] = 4294967296
+          * coprime[1] = 4294967295
+INFO:    Approximated RAM usage: 227679288 Bytes
+INFO:    Start computation (Felsenthal Index)
+
+INFO:    Total number of minimal winning coalitions of least size: 23166
+INFO:    Number of minimal winning coalitions of least size individual players belong to: 
+         Player 44: 1287
+         Player 49: 1287
+         Player 19: 1287
+         Player 3: 1283
+         Player 45: 1279
+         Player 37: 1275
+         Player 42: 1257
+         Player 11: 1257
+         Player 8: 1243
+         Player 35: 1223
+         Player 13: 1161
+         Player 25: 1125
+         Player 33: 1079
+         Player 16: 1022
+         Player 12: 963
+         Player 34: 893
+         Player 41: 813
+         Player 32: 740
+         Player 22: 666
+         Player 15: 666
+         Player 18: 279
+         Player 6: 237
+         Player 1: 149
+         Player 38: 117
+         Player 30: 95
+         Player 24: 95
+         Player 4: 71
+         Player 47: 56
+         Player 48: 50
+         Player 23: 50
+         Player 14: 50
+         Player 5: 37
+         Player 40: 27
+         Player 20: 19
+         Player 10: 19
+         Player 31: 5
+         Player 39: 2
+         Player 9: 2
+         Player 27: 0
+         Player 29: 0
+         Player 7: 0
+         Player 17: 0
+         Player 50: 0
+         Player 21: 0
+         Player 43: 0
+         Player 36: 0
+         Player 28: 0
+         Player 46: 0
+         Player 26: 0
+         Player 2: 0
+INFO:    Calculation completed (16917120µs)
+
+P1: 0.00643184
+P2: 0
+P3: 0.0553829
+P4: 0.00306484
+P5: 0.00159717
+P6: 0.0102305
+P7: 0
+P8: 0.0536562
+P9: 8.63334e-05
+P10: 0.000820167
+P11: 0.0542606
+P12: 0.0415695
+P13: 0.0501166
+P14: 0.00215834
+P15: 0.028749
+P16: 0.0441164
+P17: 0
+P18: 0.0120435
+P19: 0.0555556
+P20: 0.000820167
+P21: 0
+P22: 0.028749
+P23: 0.00215834
+P24: 0.00410084
+P25: 0.0485625
+P26: 0
+P27: 0
+P28: 0
+P29: 0
+P30: 0.00410084
+P31: 0.000215834
+P32: 0.0319434
+P33: 0.0465769
+P34: 0.0385479
+P35: 0.0527929
+P36: 0
+P37: 0.0550376
+P38: 0.00505051
+P39: 8.63334e-05
+P40: 0.0011655
+P41: 0.0350945
+P42: 0.0542606
+P43: 0
+P44: 0.0555556
+P45: 0.0552102
+P46: 0
+P47: 0.00241734
+P48: 0.00215834
+P49: 0.0555556
+P50: 0
+used memory: 229036 KB

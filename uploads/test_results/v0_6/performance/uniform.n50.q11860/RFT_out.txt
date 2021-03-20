@@ -1,0 +1,66 @@
+INFO:    Parser was successful.
+INFO:    Game was created:
+          * quota: 11860
+          * weight sum: 23719
+          * player amount: 50
+          * no null player filter
+INFO:    Calculation time estimation: trivial or not implemented (only accurate without swap-usage)
+INFO:    Using the Chinese Remainder Theorem (2 coprimes)
+          * coprime[0] = 4294967296
+          * coprime[1] = 4294967295
+INFO:    Approximated RAM usage: 9110448 Bytes
+INFO:    Start computation (RawFelsenthal)
+
+INFO:    Calculation completed (482657µs)
+
+P1: 68
+P2: 1503
+P3: 743
+P4: 14564
+P5: 4029
+P6: 0
+P7: 9682
+P8: 35
+P9: 33
+P10: 2
+P11: 8436
+P12: 14060
+P13: 134
+P14: 15897
+P15: 7
+P16: 0
+P17: 15662
+P18: 10546
+P19: 2594
+P20: 0
+P21: 466
+P22: 12803
+P23: 4066
+P24: 4
+P25: 14361
+P26: 0
+P27: 46
+P28: 0
+P29: 0
+P30: 12246
+P31: 0
+P32: 5216
+P33: 126
+P34: 3179
+P35: 134
+P36: 452
+P37: 0
+P38: 15118
+P39: 696
+P40: 0
+P41: 10766
+P42: 0
+P43: 12344
+P44: 14564
+P45: 81
+P46: 4584
+P47: 15538
+P48: 16844
+P49: 1049
+P50: 15622
+used memory: 15688 KB

@@ -1,0 +1,11 @@
+INFO:    Parser was successful.
+INFO:    Game was created:
+          * quota: 35951
+          * weight sum: 71901
+          * player amount: 150
+          * no null player filter
+INFO:    Calculation time estimation: trivial or not implemented (only accurate without swap-usage)
+INFO:    Approximated RAM usage: 6000 Bytes
+INFO:    Start computation (Tijs)
+
+ERROR:   Tijs index not defined: There are no veto players.

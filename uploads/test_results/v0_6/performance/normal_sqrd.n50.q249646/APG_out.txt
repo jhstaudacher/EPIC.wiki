@@ -1,0 +1,118 @@
+INFO:    Parser was successful.
+INFO:    Game was created:
+          * quota: 249646
+          * weight sum: 499291
+          * player amount: 50
+          * no null player filter
+INFO:    Calculation time estimation: trivial or not implemented (only accurate without swap-usage)
+INFO:    Using the Chinese Remainder Theorem (2 coprimes)
+          * coprime[0] = 4294967296
+          * coprime[1] = 4294967295
+INFO:    Approximated RAM usage: 17975760 Bytes
+INFO:    Start computation (AbsolutePublicGood)
+
+INFO:    Total number of minimal winning coalitions: 46793441725030
+INFO:    Number of minimal winning coalitions individual players belong to: 
+         Player 44: 23765873693464
+         Player 49: 23725108218681
+         Player 19: 23698256595955
+         Player 3: 23682962023337
+         Player 45: 23668230187883
+         Player 37: 23663433285652
+         Player 42: 23654045868958
+         Player 11: 23654045868958
+         Player 8: 23649418611712
+         Player 35: 23644839204392
+         Player 13: 23635914813257
+         Player 25: 23631497800120
+         Player 33: 23627157852817
+         Player 16: 23622835855370
+         Player 12: 23618667686154
+         Player 34: 23614445682682
+         Player 41: 23610302087978
+         Player 32: 23606194400427
+         Player 22: 23602158994540
+         Player 15: 23602158994540
+         Player 18: 23582661728686
+         Player 6: 23578908409349
+         Player 1: 23571509364291
+         Player 38: 23567885646714
+         Player 30: 23564305075504
+         Player 24: 23564305075504
+         Player 4: 23560753753000
+         Player 47: 23557267600284
+         Player 48: 23553810533016
+         Player 23: 23553810533016
+         Player 14: 23553810533016
+         Player 5: 23550395358827
+         Player 40: 23547030236266
+         Player 20: 23543704522072
+         Player 10: 23543704522072
+         Player 31: 23530748351649
+         Player 39: 23527600681363
+         Player 9: 23527600681363
+         Player 27: 23511771842766
+         Player 29: 23508561299085
+         Player 7: 23508561299085
+         Player 17: 23499923172797
+         Player 50: 23482592172064
+         Player 21: 23482592172064
+         Player 43: 23452009922893
+         Player 36: 23289676672965
+         Player 28: 23190643846615
+         Player 46: 23094854113739
+         Player 26: 22721774775848
+         Player 2: 22721774775848
+INFO:    Calculation completed (589636µs)
+
+P1: 0.503735
+P2: 0.485576
+P3: 0.506117
+P4: 0.503505
+P5: 0.503284
+P6: 0.503893
+P7: 0.50239
+P8: 0.5054
+P9: 0.502797
+P10: 0.503141
+P11: 0.505499
+P12: 0.504743
+P13: 0.505112
+P14: 0.503357
+P15: 0.50439
+P16: 0.504832
+P17: 0.502205
+P18: 0.503974
+P19: 0.506444
+P20: 0.503141
+P21: 0.501835
+P22: 0.50439
+P23: 0.503357
+P24: 0.503581
+P25: 0.505017
+P26: 0.485576
+P27: 0.502459
+P28: 0.495596
+P29: 0.50239
+P30: 0.503581
+P31: 0.502864
+P32: 0.504477
+P33: 0.504925
+P34: 0.504653
+P35: 0.505302
+P36: 0.497712
+P37: 0.5057
+P38: 0.503658
+P39: 0.502797
+P40: 0.503212
+P41: 0.504564
+P42: 0.505499
+P43: 0.501182
+P44: 0.507889
+P45: 0.505802
+P46: 0.493549
+P47: 0.503431
+P48: 0.503357
+P49: 0.507018
+P50: 0.501835
+used memory: 24336 KB

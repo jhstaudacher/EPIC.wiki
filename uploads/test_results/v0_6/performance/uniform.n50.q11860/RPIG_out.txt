@@ -1,0 +1,64 @@
+INFO:    Parser was successful.
+INFO:    Game was created:
+          * quota: 11860
+          * weight sum: 23719
+          * player amount: 50
+          * filtered null players: 0
+INFO:    Calculation time estimation: 0.437053s (only accurate without swap-usage)
+INFO:    Using unsigned integer
+INFO:    Approximated RAM usage: 190160 Bytes
+INFO:    Start computation (RawPowerIndexG)
+
+INFO:    Calculation completed (10957µs)
+
+P1: 2.98407e+14
+P2: 3.09598e+14
+P3: 3.06675e+14
+P4: 3.29272e+14
+P5: 3.14723e+14
+P6: 2.82888e+14
+P7: 3.22041e+14
+P8: 2.96532e+14
+P9: 2.96418e+14
+P10: 2.90014e+14
+P11: 3.20583e+14
+P12: 3.28326e+14
+P13: 3.00511e+14
+P14: 3.32778e+14
+P15: 2.92675e+14
+P16: 2.83227e+14
+P17: 3.32003e+14
+P18: 3.23094e+14
+P19: 3.12243e+14
+P20: 2.88939e+14
+P21: 3.04959e+14
+P22: 3.26145e+14
+P23: 3.14781e+14
+P24: 2.91826e+14
+P25: 3.28917e+14
+P26: 2.87468e+14
+P27: 2.97554e+14
+P28: 2.85206e+14
+P29: 2.84697e+14
+P30: 3.25322e+14
+P31: 2.82153e+14
+P32: 3.16401e+14
+P33: 3.00284e+14
+P34: 3.13338e+14
+P35: 3.00511e+14
+P36: 3.04845e+14
+P37: 2.85828e+14
+P38: 3.30517e+14
+P39: 3.06446e+14
+P40: 2.88373e+14
+P41: 3.23386e+14
+P42: 2.89335e+14
+P43: 3.25439e+14
+P44: 3.29272e+14
+P45: 2.99032e+14
+P46: 3.15532e+14
+P47: 3.31646e+14
+P48: 3.38298e+14
+P49: 3.08049e+14
+P50: 3.31884e+14
+used memory: 6968 KB

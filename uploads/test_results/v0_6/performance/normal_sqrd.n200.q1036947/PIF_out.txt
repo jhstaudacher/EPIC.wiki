@@ -1,0 +1,17 @@
+INFO:    Parser was successful.
+INFO:    Game was created:
+          * quota: 1036947
+          * weight sum: 2073892
+          * player amount: 200
+          * filtered null players: 0
+INFO:    Calculation time estimation: 1563.847688s (only accurate without swap-usage)
+INFO:    Using the Chinese Remainder Theorem (4 coprimes)
+          * coprime[0] = 9223372036854775808
+          * coprime[1] = 9223372036854775807
+          * coprime[2] = 9223372036854775805
+          * coprime[3] = 9223372036854775803
+INFO:    Approximated RAM usage: 16675699680 Bytes
+WARNING: Not enough memory! (total: 8318029824B, approximately needed: 16675699680B)
+         Nonetheless the calculation may succeed with the use of swapping but will take much longer!
+INFO:    Start computation (PowerIndexF)
+

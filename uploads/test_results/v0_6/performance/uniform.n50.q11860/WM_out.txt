@@ -1,0 +1,15 @@
+INFO:    Parser was successful.
+INFO:    Game was created:
+          * quota: 11860
+          * weight sum: 23719
+          * player amount: 50
+          * no null player filter
+INFO:    Calculation time estimation: trivial or not implemented (only accurate without swap-usage)
+INFO:    Using unsigned integer
+INFO:    Approximated RAM usage: 9488800 Bytes
+INFO:    Start computation (Number of minimal winning coalitions)
+
+INFO:    Calculation completed (2240µs)
+
+5.61035e+12
+used memory: 6876 KB

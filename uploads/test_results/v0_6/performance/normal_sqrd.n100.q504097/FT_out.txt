@@ -1,0 +1,220 @@
+INFO:    Parser was successful.
+INFO:    Game was created:
+          * quota: 504097
+          * weight sum: 1008192
+          * player amount: 100
+          * no null player filter
+INFO:    Calculation time estimation: 369.351703s (only accurate without swap-usage)
+INFO:    Using the Chinese Remainder Theorem (4 coprimes)
+          * coprime[0] = 4294967296
+          * coprime[1] = 4294967295
+          * coprime[2] = 4294967293
+          * coprime[3] = 4294967291
+INFO:    Approximated RAM usage: 1451806280 Bytes
+INFO:    Start computation (Felsenthal Index)
+
+INFO:    Total number of minimal winning coalitions of least size: 1.2174e+08
+INFO:    Number of minimal winning coalitions of least size individual players belong to: 
+         Player 79: 3478284
+         Player 96: 3478284
+         Player 18: 3478284
+         Player 22: 3478284
+         Player 6: 3478273
+         Player 89: 3477766
+         Player 16: 3477766
+         Player 34: 3476199
+         Player 8: 3476199
+         Player 27: 3473005
+         Player 10: 3466480
+         Player 54: 3460587
+         Player 76: 3439960
+         Player 50: 3439960
+         Player 29: 3439960
+         Player 77: 3423853
+         Player 39: 3423853
+         Player 71: 3401312
+         Player 65: 3329409
+         Player 9: 3329409
+         Player 84: 3274338
+         Player 64: 3202032
+         Player 51: 3202032
+         Player 12: 3202032
+         Player 78: 3109832
+         Player 87: 2856615
+         Player 85: 2856615
+         Player 83: 2856615
+         Player 20: 2856615
+         Player 73: 2505392
+         Player 98: 2301873
+         Player 63: 2301873
+         Player 68: 2082545
+         Player 7: 2082545
+         Player 45: 1626068
+         Player 81: 1199136
+         Player 1: 1199136
+         Player 5: 1008389
+         Player 59: 837597
+         Player 55: 837597
+         Player 36: 837597
+         Player 57: 686819
+         Player 31: 686819
+         Player 26: 450188
+         Player 95: 359475
+         Player 88: 359475
+         Player 28: 359475
+         Player 15: 359475
+         Player 52: 285194
+         Player 21: 285194
+         Player 11: 285194
+         Player 74: 224330
+         Player 61: 224330
+         Player 3: 224330
+         Player 86: 175832
+         Player 62: 175832
+         Player 42: 175832
+         Player 37: 175832
+         Player 4: 137743
+         Player 94: 107308
+         Player 44: 107308
+         Player 35: 107308
+         Player 70: 65470
+         Player 67: 65470
+         Player 60: 65470
+         Player 41: 50768
+         Player 2: 50768
+         Player 90: 39365
+         Player 25: 39365
+         Player 14: 39365
+         Player 13: 39365
+         Player 80: 30290
+         Player 43: 30290
+         Player 30: 23248
+         Player 75: 10818
+         Player 33: 10818
+         Player 99: 8269
+         Player 92: 8269
+         Player 53: 8269
+         Player 100: 4826
+         Player 66: 4826
+         Player 40: 4826
+         Player 97: 3750
+         Player 69: 3750
+         Player 46: 3750
+         Player 17: 3750
+         Player 91: 2912
+         Player 82: 1614
+         Player 93: 1002
+         Player 47: 1002
+         Player 24: 561
+         Player 58: 452
+         Player 38: 220
+         Player 56: 82
+         Player 23: 22
+         Player 48: 16
+         Player 32: 5
+         Player 49: 3
+         Player 72: 0
+         Player 19: 0
+INFO:    Calculation completed (216594532µs)
+
+P1: 0.00984998
+P2: 0.00041702
+P3: 0.0018427
+P4: 0.00113145
+P5: 0.00828314
+P6: 0.0285713
+P7: 0.0171065
+P8: 0.0285543
+P9: 0.0273485
+P10: 0.0284745
+P11: 0.00234265
+P12: 0.0263022
+P13: 0.000323353
+P14: 0.000323353
+P15: 0.00295281
+P16: 0.0285672
+P17: 3.08034e-05
+P18: 0.0285714
+P19: 0
+P20: 0.0234649
+P21: 0.00234265
+P22: 0.0285714
+P23: 1.80713e-07
+P24: 4.60818e-06
+P25: 0.000323353
+P26: 0.00369795
+P27: 0.0285281
+P28: 0.00295281
+P29: 0.0282566
+P30: 0.000190964
+P31: 0.00564169
+P32: 4.10712e-08
+P33: 8.88616e-05
+P34: 0.0285543
+P35: 0.000881453
+P36: 0.00688022
+P37: 0.00144432
+P38: 1.80713e-06
+P39: 0.0281243
+P40: 3.96419e-05
+P41: 0.00041702
+P42: 0.00144432
+P43: 0.000248809
+P44: 0.000881453
+P45: 0.0133569
+P46: 3.08034e-05
+P47: 8.23066e-06
+P48: 1.31428e-07
+P49: 2.46427e-08
+P50: 0.0282566
+P51: 0.0263022
+P52: 0.00234265
+P53: 6.79235e-05
+P54: 0.0284261
+P55: 0.00688022
+P56: 6.73567e-07
+P57: 0.00564169
+P58: 3.71283e-06
+P59: 0.00688022
+P60: 0.000537786
+P61: 0.0018427
+P62: 0.00144432
+P63: 0.0189081
+P64: 0.0263022
+P65: 0.0273485
+P66: 3.96419e-05
+P67: 0.000537786
+P68: 0.0171065
+P69: 3.08034e-05
+P70: 0.000537786
+P71: 0.0279392
+P72: 0
+P73: 0.0205799
+P74: 0.0018427
+P75: 8.88616e-05
+P76: 0.0282566
+P77: 0.0281243
+P78: 0.0255449
+P79: 0.0285714
+P80: 0.000248809
+P81: 0.00984998
+P82: 1.32578e-05
+P83: 0.0234649
+P84: 0.0268962
+P85: 0.0234649
+P86: 0.00144432
+P87: 0.0234649
+P88: 0.00295281
+P89: 0.0285672
+P90: 0.000323353
+P91: 2.39198e-05
+P92: 6.79235e-05
+P93: 8.23066e-06
+P94: 0.000881453
+P95: 0.00295281
+P96: 0.0285714
+P97: 3.08034e-05
+P98: 0.0189081
+P99: 6.79235e-05
+P100: 3.96419e-05
+used memory: 1424468 KB
