@@ -15,7 +15,7 @@ Cache	: 16KB (L1d), 64KB (L1i), 2048KB (L2), 8192KB (L3)
 
 ## Performance Tests
 
-Selected test results for the weighted voting game: `<repo>/test_cases/uniform.n150.q35951.csv`.
+Selected test results for the weighted voting game: [uniform.n150.q35951.csv](https://github.com/jhstaudacher/EPIC/blob/master/test_cases/uniform/uniform.n150.q35951.csv)
 
 | index 			| flags | time (sec)	| memory (MB)	| primes	|
 | ----------------- | ----- | ------------- | ------------- | --------- |
@@ -33,13 +33,13 @@ Selected test results for the weighted voting game: `<repo>/test_cases/uniform.n
 | ShapleyShubik		| -v	| 19.77			|	346.80		| 3			|
 
 Download all test results:
-- [test_v0_6__linux_8gb__performance_normal.xlsx](uploads/test_results/v0_6/test_v0_6__linux_8gb__performance_normal.xlsx) (test files: `<repo>/test_cases/normal_sqrd.n<...>.csv`)
-- [test_v0_6__linux_8gb__performance_uniform.xlsx](uploads/test_results/v0_6/test_v0_6__linux_8gb__performance_uniform.xlsx) (test files: `<repo>/test_cases/uniform.n<...>.csv`)
+- [test_v0_6__linux_8gb__performance_normal.xlsx](uploads/test_results/v0_6/test_v0_6__linux_8gb__performance_normal.xlsx) (test files: [test_cases/normal/](https://github.com/jhstaudacher/EPIC/tree/master/test_cases/normal_sqrd))
+- [test_v0_6__linux_8gb__performance_uniform.xlsx](uploads/test_results/v0_6/test_v0_6__linux_8gb__performance_uniform.xlsx) (test files: [test_cases/uniform/](https://github.com/jhstaudacher/EPIC/tree/master/test_cases/uniform))
 
 
 ## Limit Tests
 
-For this test the files in `<repo>/test_cases/linear_range_test_cases` were tested. The player number was increased from 50 to 2000 players with a time limit of 1 hour.
+For this test the files in [test_cases/linear_range_test_cases/](https://github.com/jhstaudacher/EPIC/tree/master/test_cases/linear_range_test_cases) were tested. The player number was increased from 50 to 2000 players with a time limit of 1 hour.
 
 | Index			| flags			| player count	| time (sec)	| memory (MB)	| primes	|
 | ------------- | ------------- | ------------- | ------------- | ------------- | --------- |
